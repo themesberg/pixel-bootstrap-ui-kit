@@ -2,7 +2,7 @@
 
 <p align="center">
     <a href="https://demo.themesberg.com/pixel-lite/" align="center" alt="Pixel Lite Bootstrap UI Kit Preview">
-        <img width="600" align="center" src="https://themesberg.s3.us-east-2.amazonaws.com/public/products/pixel-lite/pixel-lite-bootstrap-ui-kit-preview.gif">
+        <img width="600" align="center" src="./.github/readme/pixel-lite-bootstrap-ui-kit-preview.gif">
     </a>
 </p>
 
@@ -145,7 +145,7 @@ Pixel Lite Bootstrap UI Kit
 
 At present, we officially aim to support the last two versions of the following browsers:
 
-<img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/chrome.png" width="64" height="64"> <img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/firefox.png" width="64" height="64"> <img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/edge.png" width="64" height="64"> <img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/safari.png" width="64" height="64"> <img src="https://s3.amazonaws.com/creativetim_bucket/github/browser/opera.png" width="64" height="64">
+<img src="./.github/readme/browsers/chrome.png" width="64" height="64"> <img src="./.github/readme/browsers/firefox.png" width="64" height="64"> <img src="./.github/readme/browsers/edge.png" width="64" height="64"> <img src="./.github/readme/browsers/safari.png" width="64" height="64"> <img src="./.github/readme/browsers/opera.png" width="64" height="64">
 
 ## Resources
 - Demo: <https://demo.themesberg.com/pixel-lite/index.html>
